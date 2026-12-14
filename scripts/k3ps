@@ -1,0 +1,5 @@
+#!/bin/sh
+echo "PID    USER     COMMAND"
+ps | sed '1d' | grep -vE '\[.*\]|\{k3ps\}|bin/k3ps|sed 1d|grep -vE|^ *[0-9]+ +[^ ]+ +[0-9:]+ +ps$' | while read -r pid user time rest; do
+  printf "%-6s %-8s %s\n" "$pid" "$user" "$rest"
+done

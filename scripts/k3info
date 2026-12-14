@@ -1,0 +1,8 @@
+#!/bin/sh
+echo "=== INFO SISTEM - KELOMPOK 3 ==="
+echo "Kernel       : $(uname -s) $(uname -r) ($(uname -m))"
+echo "Uptime       : $(awk '{print $1 " detik"}' /proc/uptime 2>/dev/null)"
+echo "MemTotal     : $(awk '/MemTotal/ {print $2 " " $3}' /proc/meminfo 2>/dev/null)"
+echo "MemAvailable : $(awk '/MemAvailable/ {print $2 " " $3}' /proc/meminfo 2>/dev/null)"
+echo "kptr_restrict: $(cat /proc/sys/kernel/kptr_restrict 2>/dev/null)"
+echo "dmesg_restrict: $(cat /proc/sys/kernel/dmesg_restrict 2>/dev/null)"

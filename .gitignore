@@ -1,0 +1,8 @@
+*.img
+*.fd
+*.efi
+*.cpio.gz
+*.key
+*.docx
+*.zip
+linux-src/
